@@ -1,6 +1,3 @@
-
-body>
-</html><!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -347,7 +344,7 @@ body>
         </div>
         
         <div class="footer">
-            © 2024 LeafZuya Kalkulator Scientific | Layout Terorganisir
+            © 2025 LeafZuya Kalkulator Scientific | Layout Terorganisir
         </div>
     </div>
 
